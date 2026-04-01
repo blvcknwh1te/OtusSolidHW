@@ -1,0 +1,21 @@
+# Build artifacts
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+
+# IDE files
+.vs/
+.vscode/
+*.user
+*.rsuser
+*.suo
+*.sln.docstates
+
+# Logs and temp
+*.log
+*.tmp
+
+# NuGet
+*.nupkg
+packages/
